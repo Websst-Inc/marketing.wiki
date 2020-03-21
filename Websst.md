@@ -20,7 +20,8 @@ The website is suitable for local professionals and contractors to promote their
 
 Websst is a place for people to find a business nearby. 
 Business online, small business or online business in Europe, North America, South America, Asia, Africa, and Australia are included in the free listing directory. 
-Owners of English-speaking local or small businesses can post ads and classifieds in English for their company or brand for free, or use the paid option which provides better online exposure.
+
+Owners of English-speaking local or small businesses and registered contractors can post ads and classifieds in English for their company or brand for free, or use the paid option which provides better online exposure.
 
 ![Websst is free listings directory for online business, small or local business](https://www.websst.com/uploads/news-pictures/2-new-york-blog-post-image-20200228104451.jpg)
 
