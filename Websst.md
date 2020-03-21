@@ -5,7 +5,7 @@ Websst is a free online directory and crowd-sourced social network for small and
 Websst is oriented to small companies and brands based in Europe, but it also operates in Asia, Africa, the UK, the USA, Australia, New Zealand, and Canada. 
 Other users different than business owners can browse for business online, small business or online business and have the option to read/submit online reviews, chat with other members or send inquiries.
 
-![Websst Business Listings Directory](https://www.websst.com/uploads/news-pictures-thumbnails/--blog-post-image-20190928133119.jpg)
+![Websst Free Business Listings Directory](https://www.websst.com/uploads/news-pictures/--blog-post-image-20190928133119.jpg)
 
 ## Websst for Business
 
