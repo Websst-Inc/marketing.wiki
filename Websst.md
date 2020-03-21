@@ -1,0 +1,28 @@
+# What is Websst?
+
+Websst is a free online directory and crowd-sourced social network for small and local businesses, where registered members can publish free classifieds and listings in English. Websst is oriented to small companies and brands based in Europe, but it also operates in Asia, Africa, the UK, the USA, Australia, New Zealand, and Canada. Other users different than business owners can browse for business online, small business or online business and have the option to read/submit online reviews, chat with other members or send inquiries.
+
+## Websst for Business
+
+Websst is a free online business directory service and crowd-sourced review social network, and a public company of the same name that is headquartered in Monaco. The company develops, hosts, and markets the Websst.com website which publishes free business listings, free classifieds and crowd-sourced reviews about businesses. 
+The website is suitable for local professionals and contractors to promote their business by location and get free leads or clients by registering their business for free.
+
+## Websst "Near Me" 
+
+Websst is a place people to find a business online, small business or online business in Europe, North America, South America, Asia, Africa, and Australia. Owners of English-speaking local or small businesses can post ads and classifieds in English for their company or brand for free, or use the paid option which provides better online exposure.
+
+## Websst Services
+
+As a part of its free marketing program Websst offers to its business members following free or paid services:
+* Free business cards (visiting card) with logo and a short description of the local business in English;
+* Free business page with logo and a detailed description of the small business in English;
+* Social profile links;
+* Online Articles and Blogs in English;
+* Free classified ads for Events in English;
+* Free classified ads for Real Estate in English;
+* Free classified ads for Jobs in English;
+* Online reviews in English;
+
+## Websst Marketing
+
+Websst.com is suitable for self-marketing, online promotion, and reputation building. The published listings on Websst are optimized for local SEO and improved online visibility in SERPs.This is achieved by using AI and smart software. Business owners can respond in English to the published online reviews privately by messaging the reviewer or publicly on their profile page on Websst.
