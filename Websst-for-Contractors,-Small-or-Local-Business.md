@@ -4,7 +4,7 @@ Websst is an open project for free online business directory for Small or Local 
 
 Websst is most popular in Europe, but it also accepts listings from local brands and small companies based in Australia, the UK, Canada, the USA, New Zealand, Asia, and Africa.
 
-At Websst people search and find the right craftsman who communicates in English quickly and free of charge from larger construction projects to apartment renovations and every day repairs.
+At [Websst](https://github.com/Websst-Inc/marketing/wiki/Websst) people search and find the right craftsman who communicates in English quickly and free of charge from larger construction projects to apartment renovations and every day repairs.
 
 ## Websst for Local Professionals, Contractors or Local Business
 Websst is an online portal on which thousands of craftsmen and small local businesses present themselves. 
@@ -40,6 +40,9 @@ This cannot be prevented with a free listing published on the online portal.
 Websst is the largest handicraft portal in Europe available presently on the Internet. 
 So here you have them all: plumbers, painters, electricians, tilers, HVAC, and any other local professionals located in all countries from Europe and the European Union - Albania, Andorra, Armenia, Austria, Azerbaijan, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Georgia, Germany, Greece, Hungary, Iceland, Ireland, Italy, Kazakhstan, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, Ukraine, United Kingdom, UK, Vatican City
 You can also find relocation helpers or movers on Websst and can even place small orders such as “screwing on the shelf” as well as projects for complete new buildings. 
+
+![Websst.com is Europe's most popular business directory](https://www.websst.com/uploads/news-pictures/2-new-york-blog-post-image-20190826021052.jpg)
+
 Websst.com is interesting for local professionals that speak English, despite the occasional price printing, since there is hardly any other portal in Europe that makes it easy for customers to search for local companies and professionals and presents them so comprehensively. 
 It will really help when Websst comes with an app, separated by clients and craftsmen for iPhone and GooglePlay, which is planned in the near future.
 
