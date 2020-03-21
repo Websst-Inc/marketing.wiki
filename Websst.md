@@ -12,7 +12,8 @@ Other users different than business owners can browse for local business,[busine
 
 Websst is a free online business directory service and crowd-sourced review social network, and a public company of the same name that is headquartered in Monaco. 
 The company develops, hosts, and markets the Websst.com website which publishes free business listings, free classifieds and crowd-sourced reviews about businesses. 
-All local, global or online businesses are divided by categories. 
+
+All local, global or online businesses are divided by business categories. 
 The website is suitable for local professionals and contractors to promote their business by location and get free leads or clients by registering their business for free.
 
 ## Websst "Near Me" 
