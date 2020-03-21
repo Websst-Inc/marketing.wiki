@@ -44,7 +44,7 @@ As a part of its free marketing program Websst offers to its business members fo
 
 Websst.com is suitable for self-marketing, online promotion, and reputation building. 
 
-The published listings on Websst are optimized for local SEO and improved online visibility in SERPs.
+The published listings on Websst are optimized for [local SEO](https://github.com/Websst-Inc/marketing/wiki/Websst-for-Contractors,-Small-or-Local-Business) and improved online visibility in SERPs.
 
 This is achieved by using AI and smart software. 
 
