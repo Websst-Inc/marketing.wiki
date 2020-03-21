@@ -1,6 +1,6 @@
 # Websst for Local SEO and Business marketing
 
-Websst is an open project for free online business directory for Small or Local Business and Contractors and people who are searching for local business in English.
+Websst is an open project for free online business directory for Small or Local Business and Contractors and people who are searching for [local business listings in English.](https://www.websst.com/home)
 
 Websst is most popular in Europe, but it also accepts listings from local brands and small companies based in Australia, the UK, Canada, the USA, New Zealand, Asia, and Africa.
 
@@ -15,7 +15,7 @@ These local businesses and brands have been checked by Websst so that you can tr
 Websst.com, on the other hand, is interesting for tradesmen, because they can easily place orders through the local business portal and have a representative website that enables simple and secure customer contact. 
 Websst has been at the start for over two years now, which is a remarkable time.
 
-
+![Websst is the most popular business directory in Europe](https://www.websst.com/images/1f311890a3e7dff51fdf62ce292d72622b1d1dc1.jpg)
 ## Get in touch with Craftsmen and local Pros on Websst
 
 At Websst you have two options to find a local business, professional or craftsman that speaks English and is located or operates in Europe, Asia, North America, South America, Australia or Africa.
@@ -32,7 +32,7 @@ There are also several additional options that are subject to a fee, which shoul
 Craftsmen, on the other hand, always pay fees to be represented on the portal. With regard to the prices of orders placed via Websst, there are no regulations or fixed prices. 
 
 On Websst, every craftsman decides individually what he demands which services. So it can happen that clients receive very different cost estimates for each order. 
-The competition of the many local brands and professionals on Websst has advantages and disadvantages. 
+The competition of the many [local brands and professionals](https://www.websst.com/search_results) on Websst has advantages and disadvantages. 
 It lowers the price, but at the same time ensures that those approved local contractors or craftsmen may withdraw from Websst and no longer use the portal, as they are often undercut by possibly local brands with lower reputation and therefore do not win the contract despite a lot of time invested in the acquisition. 
 This cannot be prevented with a free listing published on the online portal.
 
