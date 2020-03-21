@@ -1,6 +1,6 @@
 # What is Websst?
 
-Websst is a free online directory and crowd-sourced social network for small and local businesses, where registered members can publish free classifieds and listings in English. 
+Websst is a free online directory and crowd-sourced social network project for small and local businesses, where registered members can publish free classifieds and listings in English. 
 
 Websst is oriented to small companies and brands based in Europe, but it also operates in Asia, Africa, the UK, the USA, Australia, New Zealand, and Canada. 
 Other users different than business owners can browse for local business,[business online](https://www.websst.com/), small business or online business and have the option to read/submit online reviews, chat with other members or send inquiries.
@@ -17,6 +17,8 @@ The website is suitable for local professionals and contractors to promote their
 Websst is a place for people to find a business nearby. 
 Business online, small business or online business in Europe, North America, South America, Asia, Africa, and Australia are included in the free listing directory. 
 Owners of English-speaking local or small businesses can post ads and classifieds in English for their company or brand for free, or use the paid option which provides better online exposure.
+
+![Websst is free listings directory for online business, small or local business](https://www.websst.com/uploads/news-pictures/2-new-york-blog-post-image-20200228104451.jpg)
 
 ## Websst Services
 
